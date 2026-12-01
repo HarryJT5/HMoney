@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "22ab1fc6-15b5-4841-bb8f-dcff5ab193a8",
+  "run_id": "2026-12-01/0332",
+  "generated_at_utc": "2026-12-01T03:33:14Z",
+  "as_of_utc": "2026-12-01T03:32:27Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "ALPS",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 0.5899999737739563,
+    "pct_change_1d": 9.461966871537818,
+    "currency": "USD",
+    "volume": 11300.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 3.0381650066375734,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.9180555570272753,
+    "atr_pct": 34.52784799123462
+  },
+  "scores": {
+    "opportunity_score": 40,
+    "structural_risk_score": 94,
+    "discount_score": 92
+  },
+  "classification": {
+    "label": "\ud83d\udd34",
+    "confidence": 0.9
+  },
+  "deployment_bias": "avoid",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_VERY_HIGH",
+      "CLASS_RED"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/ALPS",
+    "profile": "https://finance.yahoo.com/quote/ALPS/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/ALPS",
+    "market.last_price": "https://finance.yahoo.com/quote/ALPS",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/ALPS",
+    "market.volume": "https://finance.yahoo.com/quote/ALPS",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/ALPS",
+    "market.ma_50": "https://finance.yahoo.com/quote/ALPS",
+    "market.ma_200": "https://finance.yahoo.com/quote/ALPS",
+    "market.rsi_14": "https://finance.yahoo.com/quote/ALPS",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/ALPS",
+    "market.atr_pct": "https://finance.yahoo.com/quote/ALPS",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
