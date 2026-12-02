@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "d4f23463-1c99-434f-be8f-dff65b4e57f8",
+  "run_id": "2026-12-02/1755",
+  "generated_at_utc": "2026-12-02T17:56:44Z",
+  "as_of_utc": "2026-12-02T17:55:32Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "DARE",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 0.328900009393692,
+    "pct_change_1d": -0.33333444715746285,
+    "currency": "USD",
+    "volume": 19682.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 1.4382244914770126,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.8994189567852834,
+    "atr_pct": 25.450418214348396
+  },
+  "scores": {
+    "opportunity_score": 40,
+    "structural_risk_score": 92,
+    "discount_score": 91
+  },
+  "classification": {
+    "label": "\ud83d\udd34",
+    "confidence": 0.9
+  },
+  "deployment_bias": "avoid",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_VERY_HIGH",
+      "CLASS_RED"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/DARE",
+    "profile": "https://finance.yahoo.com/quote/DARE/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/DARE",
+    "market.last_price": "https://finance.yahoo.com/quote/DARE",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/DARE",
+    "market.volume": "https://finance.yahoo.com/quote/DARE",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/DARE",
+    "market.ma_50": "https://finance.yahoo.com/quote/DARE",
+    "market.ma_200": "https://finance.yahoo.com/quote/DARE",
+    "market.rsi_14": "https://finance.yahoo.com/quote/DARE",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/DARE",
+    "market.atr_pct": "https://finance.yahoo.com/quote/DARE",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
