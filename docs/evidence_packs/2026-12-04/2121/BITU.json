@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "ade9dc89-fcf5-4fad-b888-09b2b1855569",
+  "run_id": "2026-12-04/2121",
+  "generated_at_utc": "2026-12-04T21:23:32Z",
+  "as_of_utc": "2026-12-04T21:21:49Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "BITU",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 4.760000228881836,
+    "pct_change_1d": -14.388484210986718,
+    "currency": "USD",
+    "volume": 24198171.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 12.104699985980988,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.8509705651442852,
+    "atr_pct": 18.39720956969198
+  },
+  "scores": {
+    "opportunity_score": 42,
+    "structural_risk_score": 74,
+    "discount_score": 86
+  },
+  "classification": {
+    "label": "\ud83d\udfe0",
+    "confidence": 0.9
+  },
+  "deployment_bias": "reduce",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_HIGH",
+      "CLASS_ORANGE"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/BITU",
+    "profile": "https://finance.yahoo.com/quote/BITU/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/BITU",
+    "market.last_price": "https://finance.yahoo.com/quote/BITU",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/BITU",
+    "market.volume": "https://finance.yahoo.com/quote/BITU",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/BITU",
+    "market.ma_50": "https://finance.yahoo.com/quote/BITU",
+    "market.ma_200": "https://finance.yahoo.com/quote/BITU",
+    "market.rsi_14": "https://finance.yahoo.com/quote/BITU",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/BITU",
+    "market.atr_pct": "https://finance.yahoo.com/quote/BITU",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
