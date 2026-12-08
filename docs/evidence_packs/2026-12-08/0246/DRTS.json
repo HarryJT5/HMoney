@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "37dd8feb-f426-4460-a399-c9ab8d0b8473",
+  "run_id": "2026-12-08/0246",
+  "generated_at_utc": "2026-12-08T02:47:26Z",
+  "as_of_utc": "2026-12-08T02:46:29Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "DRTS",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 12.03499984741211,
+    "pct_change_1d": -1.835239618835205,
+    "currency": "USD",
+    "volume": 350600.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 11.277125027179718,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.22354839694115422,
+    "atr_pct": 5.264407948064149
+  },
+  "scores": {
+    "opportunity_score": 65,
+    "structural_risk_score": 54,
+    "discount_score": 54
+  },
+  "classification": {
+    "label": "\ud83d\udfe1",
+    "confidence": 0.9
+  },
+  "deployment_bias": "watch",
+  "explainability": {
+    "reason_codes": [
+      "OPP_MID",
+      "RISK_OK",
+      "CLASS_YELLOW"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/DRTS",
+    "profile": "https://finance.yahoo.com/quote/DRTS/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/DRTS",
+    "market.last_price": "https://finance.yahoo.com/quote/DRTS",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/DRTS",
+    "market.volume": "https://finance.yahoo.com/quote/DRTS",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/DRTS",
+    "market.ma_50": "https://finance.yahoo.com/quote/DRTS",
+    "market.ma_200": "https://finance.yahoo.com/quote/DRTS",
+    "market.rsi_14": "https://finance.yahoo.com/quote/DRTS",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/DRTS",
+    "market.atr_pct": "https://finance.yahoo.com/quote/DRTS",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}

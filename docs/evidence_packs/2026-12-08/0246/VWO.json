@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "2fa9a821-97c6-4b09-91ff-a5c1937d463f",
+  "run_id": "2026-12-08/0246",
+  "generated_at_utc": "2026-12-08T02:47:26Z",
+  "as_of_utc": "2026-12-08T02:46:29Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "VWO",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 53.47999954223633,
+    "pct_change_1d": -1.401183836121056,
+    "currency": "USD",
+    "volume": 12411400.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 58.02794996261596,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.12955727966133634,
+    "atr_pct": 2.3720475823876948
+  },
+  "scores": {
+    "opportunity_score": 47,
+    "structural_risk_score": 33,
+    "discount_score": 41
+  },
+  "classification": {
+    "label": "\ud83d\udd35",
+    "confidence": 0.9
+  },
+  "deployment_bias": "hold",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_OK",
+      "CLASS_BLUE"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/VWO",
+    "profile": "https://finance.yahoo.com/quote/VWO/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/VWO",
+    "market.last_price": "https://finance.yahoo.com/quote/VWO",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/VWO",
+    "market.volume": "https://finance.yahoo.com/quote/VWO",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/VWO",
+    "market.ma_50": "https://finance.yahoo.com/quote/VWO",
+    "market.ma_200": "https://finance.yahoo.com/quote/VWO",
+    "market.rsi_14": "https://finance.yahoo.com/quote/VWO",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/VWO",
+    "market.atr_pct": "https://finance.yahoo.com/quote/VWO",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
