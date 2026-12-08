@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "e5d140c1-bb09-462e-84ad-0555f2ce7a9b",
+  "run_id": "2026-12-08/2354",
+  "generated_at_utc": "2026-12-08T23:55:54Z",
+  "as_of_utc": "2026-12-08T23:54:25Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "OBAI",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 0.33970001339912415,
+    "pct_change_1d": -0.0882324041173832,
+    "currency": "USD",
+    "volume": 232254.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 12.147148510217667,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.9994853030100014,
+    "atr_pct": 54.838295743376534
+  },
+  "scores": {
+    "opportunity_score": 41,
+    "structural_risk_score": 95,
+    "discount_score": 99
+  },
+  "classification": {
+    "label": "\ud83d\udd34",
+    "confidence": 0.9
+  },
+  "deployment_bias": "avoid",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_VERY_HIGH",
+      "CLASS_RED"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/OBAI",
+    "profile": "https://finance.yahoo.com/quote/OBAI/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/OBAI",
+    "market.last_price": "https://finance.yahoo.com/quote/OBAI",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/OBAI",
+    "market.volume": "https://finance.yahoo.com/quote/OBAI",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/OBAI",
+    "market.ma_50": "https://finance.yahoo.com/quote/OBAI",
+    "market.ma_200": "https://finance.yahoo.com/quote/OBAI",
+    "market.rsi_14": "https://finance.yahoo.com/quote/OBAI",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/OBAI",
+    "market.atr_pct": "https://finance.yahoo.com/quote/OBAI",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}

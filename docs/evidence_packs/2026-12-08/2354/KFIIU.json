@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "ea89bc97-1c39-45f8-af60-ae848b2c59b2",
+  "run_id": "2026-12-08/2354",
+  "generated_at_utc": "2026-12-08T23:55:54Z",
+  "as_of_utc": "2026-12-08T23:54:25Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "KFIIU",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 10.779999732971191,
+    "pct_change_1d": 0.0,
+    "currency": "USD",
+    "volume": 0.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 10.682699828147888,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.08644071536240795,
+    "atr_pct": 0.0
+  },
+  "scores": {
+    "opportunity_score": 64,
+    "structural_risk_score": 29,
+    "discount_score": 30
+  },
+  "classification": {
+    "label": "\ud83d\udfe1",
+    "confidence": 0.9
+  },
+  "deployment_bias": "watch",
+  "explainability": {
+    "reason_codes": [
+      "OPP_MID",
+      "RISK_OK",
+      "CLASS_YELLOW"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/KFIIU",
+    "profile": "https://finance.yahoo.com/quote/KFIIU/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/KFIIU",
+    "market.last_price": "https://finance.yahoo.com/quote/KFIIU",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/KFIIU",
+    "market.volume": "https://finance.yahoo.com/quote/KFIIU",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/KFIIU",
+    "market.ma_50": "https://finance.yahoo.com/quote/KFIIU",
+    "market.ma_200": "https://finance.yahoo.com/quote/KFIIU",
+    "market.rsi_14": "https://finance.yahoo.com/quote/KFIIU",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/KFIIU",
+    "market.atr_pct": "https://finance.yahoo.com/quote/KFIIU",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
