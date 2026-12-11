@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "3d0fbc0b-7127-4e91-ba6a-8cbdba3e4e43",
+  "run_id": "2026-12-11/0623",
+  "generated_at_utc": "2026-12-11T06:24:05Z",
+  "as_of_utc": "2026-12-11T06:23:06Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "GALT",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 2.680000066757202,
+    "pct_change_1d": -12.13114397848073,
+    "currency": "USD",
+    "volume": 172000.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 3.2105000054836275,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.5883256570610718,
+    "atr_pct": 11.940298260872494
+  },
+  "scores": {
+    "opportunity_score": 49,
+    "structural_risk_score": 73,
+    "discount_score": 70
+  },
+  "classification": {
+    "label": "\ud83d\udfe0",
+    "confidence": 0.9
+  },
+  "deployment_bias": "reduce",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_HIGH",
+      "CLASS_ORANGE"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/GALT",
+    "profile": "https://finance.yahoo.com/quote/GALT/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/GALT",
+    "market.last_price": "https://finance.yahoo.com/quote/GALT",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/GALT",
+    "market.volume": "https://finance.yahoo.com/quote/GALT",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/GALT",
+    "market.ma_50": "https://finance.yahoo.com/quote/GALT",
+    "market.ma_200": "https://finance.yahoo.com/quote/GALT",
+    "market.rsi_14": "https://finance.yahoo.com/quote/GALT",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/GALT",
+    "market.atr_pct": "https://finance.yahoo.com/quote/GALT",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
