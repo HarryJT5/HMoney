@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "f87528ab-e509-4713-8f57-35b93b30e66f",
+  "run_id": "2026-12-15/1618",
+  "generated_at_utc": "2026-12-15T16:20:14Z",
+  "as_of_utc": "2026-12-15T16:18:24Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "RIBBU",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 13.399999618530273,
+    "pct_change_1d": -14.431674654551873,
+    "currency": "USD",
+    "volume": 1000.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 17.156474905014036,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.8997756176186177,
+    "atr_pct": 198.0863614340765
+  },
+  "scores": {
+    "opportunity_score": 49,
+    "structural_risk_score": 91,
+    "discount_score": 92
+  },
+  "classification": {
+    "label": "\ud83d\udd34",
+    "confidence": 0.9
+  },
+  "deployment_bias": "avoid",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_VERY_HIGH",
+      "CLASS_RED"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/RIBBU",
+    "profile": "https://finance.yahoo.com/quote/RIBBU/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/RIBBU",
+    "market.last_price": "https://finance.yahoo.com/quote/RIBBU",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/RIBBU",
+    "market.volume": "https://finance.yahoo.com/quote/RIBBU",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/RIBBU",
+    "market.ma_50": "https://finance.yahoo.com/quote/RIBBU",
+    "market.ma_200": "https://finance.yahoo.com/quote/RIBBU",
+    "market.rsi_14": "https://finance.yahoo.com/quote/RIBBU",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/RIBBU",
+    "market.atr_pct": "https://finance.yahoo.com/quote/RIBBU",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
