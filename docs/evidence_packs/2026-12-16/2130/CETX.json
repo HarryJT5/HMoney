@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "00749682-1088-47f3-8fed-e5ad0b8ac84a",
+  "run_id": "2026-12-16/2130",
+  "generated_at_utc": "2026-12-16T21:32:47Z",
+  "as_of_utc": "2026-12-16T21:30:31Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "CETX",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 1.4249999523162842,
+    "pct_change_1d": -4.362419919760152,
+    "currency": "USD",
+    "volume": 14935.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 26.26738999426365,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.99216171656548,
+    "atr_pct": 34.33032616786089
+  },
+  "scores": {
+    "opportunity_score": 41,
+    "structural_risk_score": 92,
+    "discount_score": 97
+  },
+  "classification": {
+    "label": "\ud83d\udd34",
+    "confidence": 0.9
+  },
+  "deployment_bias": "avoid",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_VERY_HIGH",
+      "CLASS_RED"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/CETX",
+    "profile": "https://finance.yahoo.com/quote/CETX/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/CETX",
+    "market.last_price": "https://finance.yahoo.com/quote/CETX",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/CETX",
+    "market.volume": "https://finance.yahoo.com/quote/CETX",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/CETX",
+    "market.ma_50": "https://finance.yahoo.com/quote/CETX",
+    "market.ma_200": "https://finance.yahoo.com/quote/CETX",
+    "market.rsi_14": "https://finance.yahoo.com/quote/CETX",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/CETX",
+    "market.atr_pct": "https://finance.yahoo.com/quote/CETX",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
