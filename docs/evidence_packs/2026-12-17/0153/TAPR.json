@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "33565d79-0c02-4801-a8e4-e228bfa4b794",
+  "run_id": "2026-12-17/0153",
+  "generated_at_utc": "2026-12-17T01:55:05Z",
+  "as_of_utc": "2026-12-17T01:53:56Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "TAPR",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 26.868900299072266,
+    "pct_change_1d": 0.2870277795733678,
+    "currency": "USD",
+    "volume": 110.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 26.52604947090149,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.005776108109580692,
+    "atr_pct": 0.20201341265053577
+  },
+  "scores": {
+    "opportunity_score": 58,
+    "structural_risk_score": 22,
+    "discount_score": 5
+  },
+  "classification": {
+    "label": "\ud83d\udd35",
+    "confidence": 0.9
+  },
+  "deployment_bias": "hold",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_OK",
+      "CLASS_BLUE"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/TAPR",
+    "profile": "https://finance.yahoo.com/quote/TAPR/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/TAPR",
+    "market.last_price": "https://finance.yahoo.com/quote/TAPR",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/TAPR",
+    "market.volume": "https://finance.yahoo.com/quote/TAPR",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/TAPR",
+    "market.ma_50": "https://finance.yahoo.com/quote/TAPR",
+    "market.ma_200": "https://finance.yahoo.com/quote/TAPR",
+    "market.rsi_14": "https://finance.yahoo.com/quote/TAPR",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/TAPR",
+    "market.atr_pct": "https://finance.yahoo.com/quote/TAPR",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
