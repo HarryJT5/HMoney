@@ -1,9 +1,9 @@
-# Daily Brief — UTC 2026-12-17 22:08:12Z | Local 2026-12-17 14:08:12 America/Los_Angeles
+# Daily Brief — UTC 2026-12-18 01:29:08Z | Local 2026-12-17 17:29:08 America/Los_Angeles
 
 ## Run Snapshot (diagnostic)
 - Universe: **1082** tracked (target 1100)
-- Coverage: **89.5%** success | missing bars: 114 | skipped: 0
-- Presence denominator (for %): **968** (rows with ≥1 score available)
+- Coverage: **90.6%** success | missing bars: 102 | skipped: 0
+- Presence denominator (for %): **980** (rows with ≥1 score available)
 
 ## Benchmarks (context)
 
@@ -14,70 +14,70 @@ _% Chg 1D updates during the session and can be noisy._
 ### US Equity
 | Ticker | What it represents | Opp | Risk | % Chg 1D | % off High (drawdown) | Δ200DMA (trend) |
 |---|---|---:|---:|---:|---:|---:|
-| **SPY** | S&P 500 (US large-cap) | 50 | 19 | 3.3% | 7.7% | -2.2% |
-| **QQQ** | Nasdaq 100 (US growth/tech tilt) | 52 | 26 | 4.5% | 12.1% | -2.8% |
-| **DIA** | Dow 30 (US large-cap) | 51 | 19 | 2.3% | 9.7% | -3.5% |
-| **IWM** | US small-cap (Russell 2000) | 50 | 24 | 2.5% | 13.2% | -5.4% |
-| **VTI** | US total market | 50 | 20 | 3.2% | 7.7% | -2.2% |
+| **SPY** | S&P 500 (US large-cap) | 0 | 0 | 1.1% | — | — |
+| **QQQ** | Nasdaq 100 (US growth/tech tilt) | 0 | 0 | 2.0% | — | — |
+| **DIA** | Dow 30 (US large-cap) | 0 | 0 | 0.4% | — | — |
+| **IWM** | US small-cap (Russell 2000) | 0 | 0 | 0.8% | — | — |
+| **VTI** | US total market | 0 | 0 | 1.0% | — | — |
 
 ### Global Equity
 | Ticker | What it represents | Opp | Risk | % Chg 1D | % off High (drawdown) | Δ200DMA (trend) |
 |---|---|---:|---:|---:|---:|---:|
-| **VT** | Total world (US + Intl) | 50 | 19 | 2.7% | 8.8% | -3.6% |
-| **VXUS** | International ex-US | 50 | 19 | 2.1% | 11.2% | -5.7% |
-| **VEA** | Developed markets ex-US | 50 | 18 | 2.0% | 10.8% | -5.2% |
-| **VWO** | Emerging markets | 49 | 23 | 2.5% | 12.3% | -6.8% |
+| **VT** | Total world (US + Intl) | 0 | 0 | 0.9% | — | — |
+| **VXUS** | International ex-US | 0 | 0 | 0.4% | — | — |
+| **VEA** | Developed markets ex-US | 0 | 0 | 15.5% | — | — |
+| **VWO** | Emerging markets | 0 | 0 | 1.4% | — | — |
 
 ### Rates / USD / Vol
 | Ticker | What it represents | Opp | Risk | % Chg 1D | % off High (drawdown) | Δ200DMA (trend) |
 |---|---|---:|---:|---:|---:|---:|
-| **BND** | US total bond market | 51 | 9 | -0.8% | 5.8% | -2.1% |
-| **TLT** | Long-duration US Treasuries | 55 | 16 | -1.3% | 11.3% | -3.4% |
-| **UUP** | US dollar strength proxy | 55 | 9 | -0.5% | 0.5% | 7.0% |
-| **^VIX** | Volatility index (VIX) | 63 | 82 | -14.3% | 43.2% | 8.0% |
+| **BND** | US total bond market | 0 | 0 | -23.8% | — | — |
+| **TLT** | Long-duration US Treasuries | 0 | 0 | -0.8% | — | — |
+| **UUP** | US dollar strength proxy | 0 | 0 | 0.8% | — | — |
+| **^VIX** | Volatility index (VIX) | 74 | 90 | -14.3% | 43.2% | 8.0% |
 
 ### Real Assets
 | Ticker | What it represents | Opp | Risk | % Chg 1D | % off High (drawdown) | Δ200DMA (trend) |
 |---|---|---:|---:|---:|---:|---:|
-| **GLD** | Gold | 52 | 32 | 1.2% | 31.6% | -13.9% |
-| **SLV** | Silver | 51 | 46 | 2.7% | 62.8% | -32.1% |
-| **USO** | Oil (WTI proxy) | 62 | 34 | 2.8% | 19.8% | 1.4% |
+| **GLD** | Gold | 0 | 0 | -1.2% | — | — |
+| **SLV** | Silver | 0 | 0 | -0.9% | — | — |
+| **USO** | Oil (WTI proxy) | 0 | 0 | 3.9% | — | — |
 
 ### Crypto (context)
 | Ticker | What it represents | Opp | Risk | % Chg 1D | % off High (drawdown) | Δ200DMA (trend) |
 |---|---|---:|---:|---:|---:|---:|
-| **BTC-USD** | Bitcoin (risk appetite proxy) | 43 | 53 | 4.1% | 47.1% | -33.8% |
+| **BTC-USD** | Bitcoin (risk appetite proxy) | 44 | 69 | 2.9% | 47.7% | -34.5% |
 
 ## Market Posture (macro / cross-sectional, not advice)
 **Posture:** Quiet
 **Plain English:** Across the tracked universe, neither pullback/stabilization patterns nor fragility/breakdown patterns are especially widespread right now.
 
 ### Evidence (why this posture)
-- Setup-like presence (pullback + stabilization): **38/968** (≈3.9%)
-- Fragility-like presence (weakness + instability): **114/968** (≈11.8%)
-- Net balance: **-7.9** pct-pts (setup-like minus fragility-like)
+- Setup-like presence (pullback + stabilization): **7/980** (≈0.7%)
+- Fragility-like presence (weakness + instability): **12/980** (≈1.2%)
+- Net balance: **-0.5** pct-pts (setup-like minus fragility-like)
 - Medians vs thresholds: Opportunity **0.0** (≥60) | Risk **0.0** (≥70)
-- Quadrants (both scores available: **968**):
-  - hi-opp/lo-risk: 3.7%
-  - lo-opp/hi-risk: 11.6%
-  - hi-opp/hi-risk: 0.2%
-  - lo-opp/lo-risk: 84.5%
+- Quadrants (both scores available: **980**):
+  - hi-opp/lo-risk: 0.6%
+  - lo-opp/hi-risk: 1.1%
+  - hi-opp/hi-risk: 0.1%
+  - lo-opp/lo-risk: 98.2%
 - Dispersion (middle 50% of tickers):
-  - Opportunity Q25–Q75: 0.0–50.0 (IQR 50.0)
-  - Risk Q25–Q75: 0.0–44.0 (IQR 44.0)
+  - Opportunity Q25–Q75: 0.0–0.0 (IQR 0.0)
+  - Risk Q25–Q75: 0.0–0.0 (IQR 0.0)
 
 **Auto explanation (short):**
 - Macro/inter-firm summary of how common setup-like vs fragility-like patterns are (not a forecast).
-- Presence: setup-like 38/968 (~3.9%); fragility-like 114/968 (~11.8%); net balance -7.9 pct-pts.
+- Presence: setup-like 7/980 (~0.7%); fragility-like 12/980 (~1.2%); net balance -0.5 pct-pts.
 - Medians vs thresholds: Opportunity 0.0 (≥60); Risk 0.0 (≥70).
-- Quadrants (both scores present, n=968): hi-opp/lo-risk 3.7%, lo-opp/hi-risk 11.6%, hi-opp/hi-risk 0.2%, lo-opp/lo-risk 84.5%.
+- Quadrants (both scores present, n=980): hi-opp/lo-risk 0.6%, lo-opp/hi-risk 1.1%, hi-opp/hi-risk 0.1%, lo-opp/lo-risk 98.2%.
 
 _Full explanation is available in public/state.json (posture.explanation)._
 
 ### Signal bars (descriptive)
-- Pullback/Stabilization presence: ⚪⚪⚪⚪⚪  **3.9%**
-- Breakdown/Fragility presence: ⚪⚪⚪⚪⚪  **11.8%**
-- Net tilt: 🟨🟨⚪⚪⚪  **-7.9** pct-pts
+- Pullback/Stabilization presence: ⚪⚪⚪⚪⚪  **0.7%**
+- Breakdown/Fragility presence: ⚪⚪⚪⚪⚪  **1.2%**
+- Net tilt: 🟨🟨⚪⚪⚪  **-0.5** pct-pts
 
 > **How to read:** This is macro (inter-firm) breadth. “Setup-like” and “fragility-like” describe price behavior relative to each asset’s own history. Not forecasts.
 
@@ -95,28 +95,28 @@ _HTML coloring is directional (sign/magnitude), not advice._
 ### 🟢 Pulled Back / Stabilizing (Top)
 | Ticker | State | Opp | Risk | % Chg 1D | Discount | % off High | RSI | Δ200DMA |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| **RDACU** | 🟢 High-Confidence Discount | 80 | 37 | 0.0% | 55 | 32.5% | — | 34.4% |
+| **RDAC** | 🟢 High-Confidence Discount | 88 | 56 | 0.0% | 85 | 46.0% | — | 58.9% |
 
 ### 🔴 Breakdown / Fragile (Top)
 | Ticker | State | Opp | Risk | % Chg 1D | Discount | % off High | RSI | Δ200DMA |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| **GETY** | 🔴 Structural Risk | 40 | 98 | 0.0% | 98 | 99.4% | — | -98.1% |
-| **SDST** | 🔴 Structural Risk | 41 | 97 | -10.0% | 99 | 99.9% | — | -99.6% |
-| **ANEB** | 🔴 Structural Risk | 42 | 97 | 900.0% | 92 | 95.0% | — | -72.0% |
-| **SHFS** | 🔴 Structural Risk | 41 | 96 | -8.6% | 99 | 100.0% | — | -99.8% |
-| **VVOS** | 🔴 Structural Risk | 40 | 95 | 33.1% | 97 | 99.3% | — | -96.4% |
-| **PLCE** | 🔴 Structural Risk | 39 | 93 | 0.0% | 91 | 94.3% | — | -89.0% |
-| **REFR** | 🔴 Structural Risk | 39 | 92 | -1.0% | 90 | 93.3% | — | -83.5% |
-| **FBLG** | 🔴 Structural Risk | 40 | 92 | -20.6% | 98 | 99.5% | — | -97.2% |
-| **TLSIW** | 🔴 Structural Risk | 40 | 92 | -15.1% | 84 | 85.0% | — | -70.5% |
-| **CRMX** | 🔴 Structural Risk | 41 | 92 | 12.6% | 99 | 99.7% | — | -96.5% |
-| **PMNT** | 🔴 Structural Risk | 43 | 92 | 0.0% | 83 | 83.3% | — | -48.9% |
-| **CSTE** | 🔴 Structural Risk | 39 | 91 | 14.4% | 91 | 93.9% | — | -88.7% |
+| **LYRA** | 🔴 Structural Risk | 41 | 99 | 0.0% | 100 | 100.0% | — | -99.9% |
+| **ANEB** | 🔴 Structural Risk | 43 | 94 | 900.0% | 93 | 95.0% | — | -72.0% |
+| **TLSIW** | 🔴 Structural Risk | 42 | 92 | -15.1% | 90 | 85.0% | — | -70.5% |
+| **KDKRW** | 🔴 Structural Risk | 42 | 90 | -13.2% | 92 | 91.2% | — | -79.0% |
+| **^VIX** | 🔴 Structural Risk | 74 | 90 | -14.3% | 83 | 43.2% | — | 8.0% |
+| **CREG** | 🔴 Structural Risk | 45 | 89 | 55614.3% | 97 | 97.3% | — | -82.5% |
+| **FNGR** | 🟠 Deterioration | 42 | 82 | 0.0% | 98 | 98.7% | — | -96.9% |
+| **MACI** | 🟠 Deterioration | 41 | 79 | 25.3% | 95 | 97.0% | — | -95.6% |
+| **MEMA** | 🟠 Deterioration | 44 | 73 | 2.9% | 81 | 30.9% | — | -22.9% |
+| **BBBY** | 🟠 Deterioration | 43 | 72 | -1.9% | 88 | 80.9% | — | -62.2% |
+| **FGSN** | 🟠 Deterioration | 44 | 70 | 1.7% | 80 | 28.6% | — | -19.0% |
+| **BHFAM** | 🟠 Deterioration | 45 | 70 | 15.4% | 75 | 24.2% | — | -7.7% |
 
 ### 🟡 High Opportunity + High Risk (Cross-currents)
 | Ticker | State | Opp | Risk | % Chg 1D | Discount | % off High | RSI | Δ200DMA |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| **^VIX** | 🟠 Deterioration | 63 | 82 | -14.3% | 60 | 43.2% | — | 8.0% |
+| **^VIX** | 🔴 Structural Risk | 74 | 90 | -14.3% | 83 | 43.2% | — | 8.0% |
 
 
 _Disclaimer: Diagnostic view of cross-sectional price behavior. Not investment advice._
