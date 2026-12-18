@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "f7ceed97-a0cd-4711-a846-45f7c8c12bb9",
+  "run_id": "2026-12-18/1758",
+  "generated_at_utc": "2026-12-18T17:59:20Z",
+  "as_of_utc": "2026-12-18T17:58:32Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "BDRX",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 2.8150999546051025,
+    "pct_change_1d": 186.67005842590564,
+    "currency": "USD",
+    "volume": 24483442.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 15.589324991703034,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.9831024092364024,
+    "atr_pct": 22.238349154584252
+  },
+  "scores": {
+    "opportunity_score": 42,
+    "structural_risk_score": 86,
+    "discount_score": 98
+  },
+  "classification": {
+    "label": "\ud83d\udd34",
+    "confidence": 0.9
+  },
+  "deployment_bias": "avoid",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_VERY_HIGH",
+      "CLASS_RED"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/BDRX",
+    "profile": "https://finance.yahoo.com/quote/BDRX/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/BDRX",
+    "market.last_price": "https://finance.yahoo.com/quote/BDRX",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/BDRX",
+    "market.volume": "https://finance.yahoo.com/quote/BDRX",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/BDRX",
+    "market.ma_50": "https://finance.yahoo.com/quote/BDRX",
+    "market.ma_200": "https://finance.yahoo.com/quote/BDRX",
+    "market.rsi_14": "https://finance.yahoo.com/quote/BDRX",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/BDRX",
+    "market.atr_pct": "https://finance.yahoo.com/quote/BDRX",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
