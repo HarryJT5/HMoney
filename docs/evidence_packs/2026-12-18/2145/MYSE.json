@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "fe64d012-426f-44fc-89f8-22b2068cafc6",
+  "run_id": "2026-12-18/2145",
+  "generated_at_utc": "2026-12-18T21:47:28Z",
+  "as_of_utc": "2026-12-18T21:45:27Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "MYSE",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 0.7109000086784363,
+    "pct_change_1d": 21.313989423125722,
+    "currency": "USD",
+    "volume": 233564.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 1.9121345004439354,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.8134120684107393,
+    "atr_pct": 29.782167741719416
+  },
+  "scores": {
+    "opportunity_score": 40,
+    "structural_risk_score": 82,
+    "discount_score": 87
+  },
+  "classification": {
+    "label": "\ud83d\udfe0",
+    "confidence": 0.9
+  },
+  "deployment_bias": "reduce",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_HIGH",
+      "CLASS_ORANGE"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/MYSE",
+    "profile": "https://finance.yahoo.com/quote/MYSE/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/MYSE",
+    "market.last_price": "https://finance.yahoo.com/quote/MYSE",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/MYSE",
+    "market.volume": "https://finance.yahoo.com/quote/MYSE",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/MYSE",
+    "market.ma_50": "https://finance.yahoo.com/quote/MYSE",
+    "market.ma_200": "https://finance.yahoo.com/quote/MYSE",
+    "market.rsi_14": "https://finance.yahoo.com/quote/MYSE",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/MYSE",
+    "market.atr_pct": "https://finance.yahoo.com/quote/MYSE",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
