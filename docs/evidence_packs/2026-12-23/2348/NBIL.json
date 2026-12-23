@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "c3ff29e3-9bd6-4ca6-8fb4-970a9b6631d7",
+  "run_id": "2026-12-23/2348",
+  "generated_at_utc": "2026-12-23T23:49:53Z",
+  "as_of_utc": "2026-12-23T23:48:50Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "NBIL",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 2.680000066757202,
+    "pct_change_1d": -8.219178194041366,
+    "currency": "USD",
+    "volume": 6006096.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 22.62438999772072,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.957521000788153,
+    "atr_pct": 20.759593821680063
+  },
+  "scores": {
+    "opportunity_score": 42,
+    "structural_risk_score": 75,
+    "discount_score": 91
+  },
+  "classification": {
+    "label": "\ud83d\udfe0",
+    "confidence": 0.9
+  },
+  "deployment_bias": "reduce",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_HIGH",
+      "CLASS_ORANGE"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/NBIL",
+    "profile": "https://finance.yahoo.com/quote/NBIL/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/NBIL",
+    "market.last_price": "https://finance.yahoo.com/quote/NBIL",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/NBIL",
+    "market.volume": "https://finance.yahoo.com/quote/NBIL",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/NBIL",
+    "market.ma_50": "https://finance.yahoo.com/quote/NBIL",
+    "market.ma_200": "https://finance.yahoo.com/quote/NBIL",
+    "market.rsi_14": "https://finance.yahoo.com/quote/NBIL",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/NBIL",
+    "market.atr_pct": "https://finance.yahoo.com/quote/NBIL",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
