@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "7492b49b-4cb1-42b9-8277-83bc2d551a11",
+  "run_id": "2026-12-30/0135",
+  "generated_at_utc": "2026-12-30T01:37:15Z",
+  "as_of_utc": "2026-12-30T01:35:42Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "GVLU",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 28.260000228881836,
+    "pct_change_1d": -0.2928419076985378,
+    "currency": "USD",
+    "volume": 4265.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 27.409784994125367,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.05447002920244647,
+    "atr_pct": 1.214235851514636
+  },
+  "scores": {
+    "opportunity_score": 59,
+    "structural_risk_score": 46,
+    "discount_score": 31
+  },
+  "classification": {
+    "label": "\ud83d\udd35",
+    "confidence": 0.9
+  },
+  "deployment_bias": "hold",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_OK",
+      "CLASS_BLUE"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/GVLU",
+    "profile": "https://finance.yahoo.com/quote/GVLU/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/GVLU",
+    "market.last_price": "https://finance.yahoo.com/quote/GVLU",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/GVLU",
+    "market.volume": "https://finance.yahoo.com/quote/GVLU",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/GVLU",
+    "market.ma_50": "https://finance.yahoo.com/quote/GVLU",
+    "market.ma_200": "https://finance.yahoo.com/quote/GVLU",
+    "market.rsi_14": "https://finance.yahoo.com/quote/GVLU",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/GVLU",
+    "market.atr_pct": "https://finance.yahoo.com/quote/GVLU",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}

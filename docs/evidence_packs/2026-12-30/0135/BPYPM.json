@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "d480fa5d-898a-483e-8a99-324aeb6c5bba",
+  "run_id": "2026-12-30/0135",
+  "generated_at_utc": "2026-12-30T01:37:15Z",
+  "as_of_utc": "2026-12-30T01:35:42Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "BPYPM",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 14.739999771118164,
+    "pct_change_1d": -1.667778544477938,
+    "currency": "USD",
+    "volume": 17614.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 16.13930000305176,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.1553009096467678,
+    "atr_pct": 2.4520249034887676
+  },
+  "scores": {
+    "opportunity_score": 46,
+    "structural_risk_score": 61,
+    "discount_score": 62
+  },
+  "classification": {
+    "label": "\ud83d\udd35",
+    "confidence": 0.9
+  },
+  "deployment_bias": "hold",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_OK",
+      "CLASS_BLUE"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/BPYPM",
+    "profile": "https://finance.yahoo.com/quote/BPYPM/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/BPYPM",
+    "market.last_price": "https://finance.yahoo.com/quote/BPYPM",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/BPYPM",
+    "market.volume": "https://finance.yahoo.com/quote/BPYPM",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/BPYPM",
+    "market.ma_50": "https://finance.yahoo.com/quote/BPYPM",
+    "market.ma_200": "https://finance.yahoo.com/quote/BPYPM",
+    "market.rsi_14": "https://finance.yahoo.com/quote/BPYPM",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/BPYPM",
+    "market.atr_pct": "https://finance.yahoo.com/quote/BPYPM",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
