@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "c966dd99-1421-4d1b-9d89-192ca803cdf8",
+  "run_id": "2027-01-01/0322",
+  "generated_at_utc": "2027-01-01T03:23:35Z",
+  "as_of_utc": "2027-01-01T03:22:44Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "FTEK",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 1.4900000095367432,
+    "pct_change_1d": 2.758617968111432,
+    "currency": "USD",
+    "volume": 97000.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 1.4711500018835069,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.3257918625259078,
+    "atr_pct": 6.80728756670434
+  },
+  "scores": {
+    "opportunity_score": 62,
+    "structural_risk_score": 58,
+    "discount_score": 49
+  },
+  "classification": {
+    "label": "\ud83d\udfe1",
+    "confidence": 0.9
+  },
+  "deployment_bias": "watch",
+  "explainability": {
+    "reason_codes": [
+      "OPP_MID",
+      "RISK_OK",
+      "CLASS_YELLOW"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/FTEK",
+    "profile": "https://finance.yahoo.com/quote/FTEK/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/FTEK",
+    "market.last_price": "https://finance.yahoo.com/quote/FTEK",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/FTEK",
+    "market.volume": "https://finance.yahoo.com/quote/FTEK",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/FTEK",
+    "market.ma_50": "https://finance.yahoo.com/quote/FTEK",
+    "market.ma_200": "https://finance.yahoo.com/quote/FTEK",
+    "market.rsi_14": "https://finance.yahoo.com/quote/FTEK",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/FTEK",
+    "market.atr_pct": "https://finance.yahoo.com/quote/FTEK",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}

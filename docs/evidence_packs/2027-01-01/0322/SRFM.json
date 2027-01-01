@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "d041f535-b7dc-4f81-9c6b-e37fd81dc563",
+  "run_id": "2027-01-01/0322",
+  "generated_at_utc": "2027-01-01T03:23:35Z",
+  "as_of_utc": "2027-01-01T03:22:44Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "SRFM",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 0.33000001311302185,
+    "pct_change_1d": 6.109332554448166,
+    "currency": "USD",
+    "volume": 12241600.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 0.8647800004482269,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.8978328138810101,
+    "atr_pct": 27.29437265991303
+  },
+  "scores": {
+    "opportunity_score": 44,
+    "structural_risk_score": 76,
+    "discount_score": 80
+  },
+  "classification": {
+    "label": "\ud83d\udfe0",
+    "confidence": 0.9
+  },
+  "deployment_bias": "reduce",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_HIGH",
+      "CLASS_ORANGE"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/SRFM",
+    "profile": "https://finance.yahoo.com/quote/SRFM/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/SRFM",
+    "market.last_price": "https://finance.yahoo.com/quote/SRFM",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/SRFM",
+    "market.volume": "https://finance.yahoo.com/quote/SRFM",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/SRFM",
+    "market.ma_50": "https://finance.yahoo.com/quote/SRFM",
+    "market.ma_200": "https://finance.yahoo.com/quote/SRFM",
+    "market.rsi_14": "https://finance.yahoo.com/quote/SRFM",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/SRFM",
+    "market.atr_pct": "https://finance.yahoo.com/quote/SRFM",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
