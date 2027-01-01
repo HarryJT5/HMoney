@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "3f1b8b9e-a174-43b5-83bd-dff14c8e261f",
+  "run_id": "2027-01-01/0130",
+  "generated_at_utc": "2027-01-01T01:31:08Z",
+  "as_of_utc": "2027-01-01T01:30:02Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "FACTU",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 10.8100004196167,
+    "pct_change_1d": 0.0,
+    "currency": "USD",
+    "volume": 0.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 10.90220001220703,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.14274379746770346,
+    "atr_pct": 0.31716569970245034
+  },
+  "scores": {
+    "opportunity_score": 70,
+    "structural_risk_score": 43,
+    "discount_score": 61
+  },
+  "classification": {
+    "label": "\ud83d\udfe1",
+    "confidence": 0.9
+  },
+  "deployment_bias": "watch",
+  "explainability": {
+    "reason_codes": [
+      "OPP_MID",
+      "RISK_OK",
+      "CLASS_YELLOW"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/FACTU",
+    "profile": "https://finance.yahoo.com/quote/FACTU/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/FACTU",
+    "market.last_price": "https://finance.yahoo.com/quote/FACTU",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/FACTU",
+    "market.volume": "https://finance.yahoo.com/quote/FACTU",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/FACTU",
+    "market.ma_50": "https://finance.yahoo.com/quote/FACTU",
+    "market.ma_200": "https://finance.yahoo.com/quote/FACTU",
+    "market.rsi_14": "https://finance.yahoo.com/quote/FACTU",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/FACTU",
+    "market.atr_pct": "https://finance.yahoo.com/quote/FACTU",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
