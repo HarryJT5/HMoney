@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "1663a952-8f77-4bdf-bb56-f92f327f447b",
+  "run_id": "2027-01-02/0141",
+  "generated_at_utc": "2027-01-02T01:42:29Z",
+  "as_of_utc": "2027-01-02T01:41:25Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "FLYX",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 1.1100000143051147,
+    "pct_change_1d": 15.025911344234256,
+    "currency": "USD",
+    "volume": 206900.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 1.5653999945521355,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.8464730274720857,
+    "atr_pct": 9.980695613044503
+  },
+  "scores": {
+    "opportunity_score": 49,
+    "structural_risk_score": 80,
+    "discount_score": 86
+  },
+  "classification": {
+    "label": "\ud83d\udfe0",
+    "confidence": 0.9
+  },
+  "deployment_bias": "reduce",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_HIGH",
+      "CLASS_ORANGE"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/FLYX",
+    "profile": "https://finance.yahoo.com/quote/FLYX/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/FLYX",
+    "market.last_price": "https://finance.yahoo.com/quote/FLYX",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/FLYX",
+    "market.volume": "https://finance.yahoo.com/quote/FLYX",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/FLYX",
+    "market.ma_50": "https://finance.yahoo.com/quote/FLYX",
+    "market.ma_200": "https://finance.yahoo.com/quote/FLYX",
+    "market.rsi_14": "https://finance.yahoo.com/quote/FLYX",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/FLYX",
+    "market.atr_pct": "https://finance.yahoo.com/quote/FLYX",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
