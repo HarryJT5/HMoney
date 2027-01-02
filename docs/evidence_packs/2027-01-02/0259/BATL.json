@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.2",
+  "pack_id": "a393f042-f6fa-4876-ad7a-cb300dc64099",
+  "run_id": "2027-01-02/0259",
+  "generated_at_utc": "2027-01-02T03:00:00Z",
+  "as_of_utc": "2027-01-02T02:59:10Z",
+  "data_freshness_sec": 0,
+  "asset": {
+    "symbol": "BATL",
+    "asset_type": "equity"
+  },
+  "market": {
+    "last_price": 0.6949999928474426,
+    "pct_change_1d": 19.621347368706154,
+    "currency": "USD",
+    "volume": 7165900.0,
+    "avg_volume_20d": null,
+    "ma_50": null,
+    "ma_200": 1.8763749982416629,
+    "rsi_14": null,
+    "pct_off_52w_high": 0.9748916190323348,
+    "atr_pct": 9.691675522111883
+  },
+  "scores": {
+    "opportunity_score": 48,
+    "structural_risk_score": 78,
+    "discount_score": 94
+  },
+  "classification": {
+    "label": "\ud83d\udfe0",
+    "confidence": 0.9
+  },
+  "deployment_bias": "reduce",
+  "explainability": {
+    "reason_codes": [
+      "OPP_LOW",
+      "RISK_HIGH",
+      "CLASS_ORANGE"
+    ],
+    "notes": ""
+  },
+  "links": {
+    "provider": "yfinance",
+    "quote": "https://finance.yahoo.com/quote/BATL",
+    "profile": "https://finance.yahoo.com/quote/BATL/profile",
+    "methodology": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md"
+  },
+  "field_links": {
+    "asset.symbol": "https://finance.yahoo.com/quote/BATL",
+    "market.last_price": "https://finance.yahoo.com/quote/BATL",
+    "market.pct_change_1d": "https://finance.yahoo.com/quote/BATL",
+    "market.volume": "https://finance.yahoo.com/quote/BATL",
+    "market.avg_volume_20d": "https://finance.yahoo.com/quote/BATL",
+    "market.ma_50": "https://finance.yahoo.com/quote/BATL",
+    "market.ma_200": "https://finance.yahoo.com/quote/BATL",
+    "market.rsi_14": "https://finance.yahoo.com/quote/BATL",
+    "market.pct_off_52w_high": "https://finance.yahoo.com/quote/BATL",
+    "market.atr_pct": "https://finance.yahoo.com/quote/BATL",
+    "scores.opportunity_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#opportunity-score",
+    "scores.structural_risk_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#structural-risk-score",
+    "scores.discount_score": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#discount-score",
+    "classification.label": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#classifications",
+    "deployment_bias": "https://github.com/HarryJT5/HMoney/blob/main/docs/methodology.md#deployment-bias"
+  }
+}
